@@ -2,8 +2,9 @@
 
 A simple single-page application built with React that allows users to manage a portfolio of projects. Users can add, search, and delete projects dynamically.
 
-##  Live Demo
-https://github.com/mburutabitha373-creator/portfolio-platform
+
+## Live Demo
+https://portfolio-platform-lovat.vercel.app
 
 ##  Features
 
